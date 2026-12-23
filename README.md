@@ -87,6 +87,7 @@ cd lab
 docker compose up -d
 python3 ../exploit.py -u http://127.0.0.1:8085/index.php --container php2shell-lab -c 'id>/tmp/x'
 docker compose down
+snmpwalk -v2c -c public 192.168.10.10 1.3.6.1.4.1.8072.1.3.2 
 ```
 
 Change the image tag in `lab/docker-compose.yml` to target another affected branch
